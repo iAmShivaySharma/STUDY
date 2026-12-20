@@ -1,33 +1,33 @@
 {
   "dsa": {
     "current_day": 1,
-    "consecutive_skips": 127,
+    "consecutive_skips": 128,
     "completed_days": [],
-    "last_issue_number": 136
+    "last_issue_number": 137
   },
   "system_design": {
     "current_day": 1,
-    "consecutive_skips": 127,
+    "consecutive_skips": 128,
     "completed_days": [],
-    "last_issue_number": 136
+    "last_issue_number": 137
   },
   "sql": {
     "current_day": 1,
-    "consecutive_skips": 127,
+    "consecutive_skips": 128,
     "completed_days": [],
-    "last_issue_number": 136
+    "last_issue_number": 137
   },
   "machine_coding": {
     "current_day": 1,
-    "consecutive_skips": 127,
+    "consecutive_skips": 128,
     "completed_days": [],
-    "last_issue_number": 136
+    "last_issue_number": 137
   },
   "streak": {
     "current": 0,
     "longest": 0,
     "total_days_studied": 0,
-    "total_days_skipped": 127,
+    "total_days_skipped": 128,
     "last_completed_date": null
   }
 }
